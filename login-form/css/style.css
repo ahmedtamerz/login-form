@@ -1,0 +1,55 @@
+body{
+    background-color: var(--main-color);
+    --main-color:#24353F;
+}
+.card{
+    width: 50%;
+    height:50%;
+    background-color: var(--main-color);
+}
+.card text {
+     color: #17A2B8;
+}
+.card .text{
+    color: #17A2B8;
+
+}
+a .text{
+    cursor: pointer;
+}
+
+.btn{
+   border: 1px solid #17A2B8 ;
+   color:#17A2B8;
+}
+.btn:hover{
+    background-color: #17A2B8;
+    color: white;
+}
+.container{
+    width: 80%;
+    z-index: 1;
+    position: relative;
+}
+.home-nav .logo{
+    font-size:20px;
+    color: white;
+}
+.home-nav .btn{
+    color: rgb(165, 153, 153);
+    transition: all 0.3s;
+}
+.home-nav .btn:hover{
+    background-color: #DE8A29;
+    color: white;
+}
+.welcome-txt{
+    width: 50%;
+    height: 20%;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.5) ;
+    color: #17A2B8;
+}
+.shadow-custome{
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.5);
+    z-index: -1;
+}
